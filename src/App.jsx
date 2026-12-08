@@ -414,7 +414,7 @@ function RangeControl({ label, value, min, max, step, unit, onChange }) {
         <span>{label}</span>
         <span className="range-value">{value}{unit}</span>
       </span>
-      <input type="range" min={min} max={max} step={step} value={value} style={{ background: `linear-gradient(to right, #a9cb80 0%, #a9cb80 ${progress}%, #3b3e39 ${progress}%, #3b3e39 100%)` }} onChange={(event) => onChange(Number(event.target.value))} />
+      <input type="range" min={min} max={max} step={step} value={value} style={{ background: `linear-gradient(to right, #79c9ff 0%, #79c9ff ${progress}%, #3b3e39 ${progress}%, #3b3e39 100%)` }} onChange={(event) => onChange(Number(event.target.value))} />
       <span className="range-ends"><span>{label === 'Density' ? 'Fine' : label === 'Particle size' ? 'Soft' : 'Slow'}</span><span>{label === 'Density' ? 'Airy' : label === 'Particle size' ? 'Bold' : 'Fluid'}</span></span>
     </label>
   );
